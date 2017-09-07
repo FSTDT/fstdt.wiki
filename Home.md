@@ -1,9 +1,10 @@
 # Welcome to the FSTDT development wiki! #
 
-Right now this wiki just contains information and references for anybody interested in helping make the new version FSTDT. More stuff will be added later! 
+Right now this wiki just contains information and references for anybody interested in helping make the new version of FSTDT. More stuff will be added later! 
 
 ## Wanna help out?
-If you want to help write the next version of FSTDT, contact shy or pyro in the IRC. FSTDT's code consists of Phoenix, HTML, CSS, JavaScript, PostgreSQL, and a couple of shell scripts. To help out, you either need basic knowledge and experience with a couple or more of those things, or you need to be willing to learn and get your hands dirty. Shy will happily mentor you as long as you're computer literate, able to use IRC, know the very basics of programming, and aren't afraid of doing a little self-study. 
+
+If you want to help write the next version of FSTDT, then contact shy or pyro in the IRC. FSTDT's code consists of Phoenix, HTML, CSS, JavaScript, PostgreSQL, and a couple of shell scripts. But don't panic! You don't need to know _all_ of these things. To help out, you only need basic knowledge and experience with a few of them, or you need to be willing to learn them and get your hands dirty. Shy will happily mentor you as long as you're computer literate, able to use IRC, know the very basics of programming, and aren't afraid of doing a little self-study. 
 
 ## Current devs 
 - shy (spikedee)

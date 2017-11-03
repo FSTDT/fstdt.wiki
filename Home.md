@@ -18,11 +18,11 @@ If you want to help write the next version of FSTDT, then contact shy or pyro in
 * __Main channel:__ #fstdt
 * __Dev channel:__ #fstdt-dev
 
-### boringbot: the #fstdt-dev bot
+### boringbot: the #fstdt/#fstdt-dev bot
 - You can use boringbot to leave a message for someone using `!tell $user $something`, where `$user` is whom you wish to leave a message, and `$message` is what you want to say. (Leave out the dollar signs.) 
 - When you leave the channel and come back, boringbot will automatically give you any messages you received while you were gone. 
 - Make sure to give him a `!botsnack` for being a good bot!
-- Boringbot can also do lots of other neat things. Try asking it for `!help` or check out [its GitHub](https://github.com/bors-ng/boringbot) to get started.
+- Boringbot can also do lots of other neat things. Try asking it for `!help` or check out [its GitHub](https://github.com/notriddle/boringbot) to get started.
 
 ## Educate thyself
 Here are some useful references and tutorials. Feel free to add your own. 

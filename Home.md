@@ -42,4 +42,4 @@ Here are some useful references and tutorials. Feel free to add your own.
 - [PostgreSQL Docs](https://www.postgresql.org/docs/10/)
 
 ## Random things
-They shall be put here.
+- [[YsCodes bugs, quirks, and other oddities|YsCodes-oddities]]: Way too many issues here to actually put them in issues.
